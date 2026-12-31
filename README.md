@@ -4,10 +4,10 @@ A console-based Snake Game written in C++ with an Auto Play mode powered by Brea
 DSA Lab Project, BS(AI), SZABIST Islamabad. Instructor: Mr. Muhammad Waleed.
 
 ## Group Members
-| Name | Registration No. | Contribution |
-| Dua Fatima | 25108296 | `Snake.h`: queue, board, linked list snake |
-| Farheen Mirza | 25108302 | `Features.h`: food, high scores, BFS auto play |
-| Shumaila Yaseen | 25108335 | `main.cpp`: menu and game loop, `README.md` |
+| Name | Registration No.|
+| Dua Fatima | 25108296 | 
+| Farheen Mirza | 25108302 | 
+| Shumaila Yaseen | 25108335 |
 
 ## Features
 - Manual play using the keyboard
@@ -18,15 +18,15 @@ DSA Lab Project, BS(AI), SZABIST Islamabad. Instructor: Mr. Muhammad Waleed.
 - Top 5 high scores saved in a file
 
 ## Data Structures and Algorithms
-| Name | Used for |
+| Name | Used for:
 
-| Linked list | Snake body |
-| Queue | Key presses and BFS |
-| 2D array | Game board |
-| Array | High scores |
-| BFS | Auto Play path finding |
-| Bubble sort | Sorting high scores |
-| Linear search | Self-collision check |
+| Linked list for Snake body |
+| Queue for Key presses and BFS |
+| 2D array for Game board |
+| Array for High scores |
+| BFS for Auto Play path finding |
+| Bubble sort for Sorting high scores |
+| Linear search for Self-collision check |
 
 OOP concepts used: classes, encapsulation, inheritance, polymorphism and abstraction.
 
